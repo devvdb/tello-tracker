@@ -1,25 +1,22 @@
-import numpy as np
+# config.py
 
-# ================== FRAME SETTINGS ==================
-WIDTH, HEIGHT = 480, 360
-CENTER_X = WIDTH // 2
-CENTER_Y = HEIGHT // 2
+FRAME_WIDTH = 480
+FRAME_HEIGHT = 360
 
-# ================== RED HSV RANGE ==================
-LOWER_RED_1 = np.array([0, 120, 70])
-UPPER_RED_1 = np.array([10, 255, 255])
-LOWER_RED_2 = np.array([170, 120, 70])
-UPPER_RED_2 = np.array([179, 255, 255])
+CENTER_X = FRAME_WIDTH // 2
+CENTER_Y = FRAME_HEIGHT // 2
 
-# ================== CONTROL GAINS ==================
-YAW_GAIN = 0.4
-UD_GAIN  = 0.4
-FB_GAIN  = 0.002
+HSV_LOWER_RED1 = (0, 120, 70)
+HSV_UPPER_RED1 = (10, 255, 255)
 
-MAX_YAW = 50
-MAX_UD  = 30
-MAX_FB  = 25
+HSV_LOWER_RED2 = (170, 120, 70)
+HSV_UPPER_RED2 = (180, 255, 255)
 
-AREA_TARGET = 15000
-MIN_AREA = 800
+AREA_THRESHOLD = 500
+AREA_TARGET = 5000
 
+KP_YAW = 0.4
+KP_UD = 0.4
+KP_FB = 0.002
+
+MAX_SPEED = 30
