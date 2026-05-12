@@ -21,6 +21,7 @@ def main():
     while True:
 
         frame = drone.get_frame()
+        frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
         frame = cv2.resize(frame, (config.FRAME_WIDTH, config.FRAME_HEIGHT))
 
         detection = vision.detect_red(frame)
